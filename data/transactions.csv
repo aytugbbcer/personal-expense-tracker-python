@@ -1,0 +1,8 @@
+date,type,category,amount,description
+2026-05-15,Income,Income,15000.0,Monthly allowance
+2026-05-15,Expense,Food,1250.0,Grocery and market
+2026-05-15,Expense,Transport,900.0,Fuel
+2026-05-15,Expense,Education,750.0,Course Books
+2026-05-15,Expense,Entertainment,500.0,Cinema
+2026-05-15,Expense,Shopping,1200.0,Clothes
+2026-05-15,Expense,Health,350.0,Pharmacy
