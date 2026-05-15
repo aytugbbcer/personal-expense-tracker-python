@@ -127,6 +127,7 @@ Choose an option:
 
 ![Expense Pie Chart](screenshots/expense-pie-chart.png)
 
+
 ## What I Learned
 
 - How to build a menu-based Python application
